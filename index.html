@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <meta name="description" content="O menu do casamento de Patricio & Percina, celebrado com carinho.">
+  <title>Menu | Patricio &amp; Percina</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#" aria-label="Voltar ao início">P <span>&amp;</span> P</a>
+      <p class="topbar-note">um dia para guardar</p>
+      <div class="topbar-actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Ativar modo noturno" aria-pressed="false" title="Alternar modo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> uma celebração de amor <span class="eyebrow-line"></span></p>
+          <h1 id="page-title">Menu<span class="title-period">.</span></h1>
+          <p class="hero-description">Sabores para partilhar,<br>memórias para levar.</p>
+          <div class="couple-lockup">
+            <p class="couple-names">Patricio <span>&amp;</span> Percina</p>
+            <p class="wedding-date"><span>19</span><i></i><span>12</span><i></i><span>26</span></p>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="botanical" viewBox="0 0 300 390" fill="none">
+            <path d="M151 369C147 305 172 246 155 183C144 142 122 104 139 30" />
+            <path d="M151 306C117 275 87 275 64 284C82 303 112 316 151 306Z" />
+            <path d="M158 270C194 245 217 246 241 253C223 273 195 284 158 270Z" />
+            <path d="M154 219C122 192 99 192 77 199C96 219 123 230 154 219Z" />
+            <path d="M151 171C179 145 202 142 224 147C209 169 184 181 151 171Z" />
+            <path d="M140 123C112 101 99 78 100 56C120 68 139 91 140 123Z" />
+            <path d="M147 88C170 66 178 45 172 24C154 39 143 61 147 88Z" />
+            <path d="M62 284C89 286 119 295 151 306M241 253C214 257 185 265 158 270M77 199C103 203 130 211 154 219M224 147C197 152 172 162 151 171M100 56C119 75 132 96 140 123M172 24C158 44 150 65 147 88" />
+            <path class="botanical-bloom" d="M139 31C129 23 130 11 139 6C148 11 149 23 139 31ZM139 31C131 34 122 29 123 21C130 17 138 21 139 31ZM139 31C147 34 156 29 155 21C148 17 140 21 139 31Z" />
+          </svg>
+          <span class="art-caption">feito para celebrar</span>
+        </div>
+        <div class="hero-rule"><span>✳</span></div>
+      </section>
+
+      <section class="menu-area" aria-labelledby="menu-heading">
+        <div class="section-heading">
+          <p class="eyebrow">à mesa</p>
+          <h2 id="menu-heading">Uma viagem de sabores</h2>
+          <p>Escolhidos com carinho para este dia especial.</p>
+        </div>
+
+        <nav class="menu-filters" aria-label="Filtrar secções do menu">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Menu completo</button>
+          <button class="filter-button" type="button" data-filter="entradas" aria-pressed="false">Entradas</button>
+          <button class="filter-button" type="button" data-filter="grelhados" aria-pressed="false">Grelhados</button>
+          <button class="filter-button" type="button" data-filter="mariscos" aria-pressed="false">Mariscos</button>
+          <button class="filter-button" type="button" data-filter="saladas" aria-pressed="false">Saladas</button>
+          <button class="filter-button" type="button" data-filter="acompanhamentos" aria-pressed="false">Acompanhamentos</button>
+          <button class="filter-button" type="button" data-filter="quentes" aria-pressed="false">Pratos quentes</button>
+          <button class="filter-button" type="button" data-filter="tipicos" aria-pressed="false">Pratos típicos</button>
+        </nav>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card card-featured" data-category="entradas">
+            <div class="card-topline"><span>01</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">para começar</p>
+            <h3>Entradas</h3>
+            <ul>
+              <li>Chamussas de Carne</li>
+              <li>Spring Rolls de vegetais</li>
+              <li>Rissois de Camarão</li>
+              <li>Coxinhas de Frango</li>
+              <li>Almôadinhas</li>
+            </ul>
+            <span class="card-mark" aria-hidden="true">✳</span>
+          </article>
+
+          <article class="menu-card" data-category="grelhados">
+            <div class="card-topline"><span>02</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">no ponto perfeito</p>
+            <h3>Grelhados</h3>
+            <ul>
+              <li>Frango</li>
+              <li>Carne de Porco</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="mariscos">
+            <div class="card-topline"><span>03</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">sabores do mar</p>
+            <h3>Mariscos</h3>
+            <ul>
+              <li>Peixe às Cabês</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="saladas">
+            <div class="card-topline"><span>04</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">frescos e coloridos</p>
+            <h3>Saladas</h3>
+            <ul>
+              <li>Massa faro-faro</li>
+              <li>Arranjo de Legumes</li>
+              <li>Grega</li>
+              <li>Beterraba com Maçã</li>
+              <li>Salada Russa</li>
+              <li>Lasca de Frango</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="acompanhamentos">
+            <div class="card-topline"><span>05</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">para acompanhar</p>
+            <h3>Acompanhamentos</h3>
+            <ul>
+              <li>Arroz Biryani</li>
+              <li>Arroz de Ervilha com Cenoura</li>
+              <li>Arroz Verde</li>
+              <li>Xima</li>
+              <li>Batata Corada</li>
+            </ul>
+          </article>
+
+          <article class="menu-card" data-category="quentes">
+            <div class="card-topline"><span>06</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">da nossa cozinha</p>
+            <h3>Pratos quentes</h3>
+            <ul>
+              <li>Guisado de Vaca à Indiana</li>
+              <li>Carne Assada na Panela</li>
+              <li>Feijoada com todos</li>
+              <li>Pato Estufado</li>
+              <li>Lasanha de Carne</li>
+              <li>Carne de Cabrito</li>
+            </ul>
+          </article>
+
+          <article class="menu-card card-wide" data-category="tipicos">
+            <div class="card-topline"><span>07</span><span class="card-flourish">✳</span></div>
+            <p class="card-kicker">tradição à mesa</p>
+            <h3>Pratos típicos</h3>
+            <ul class="wide-list">
+              <li>Matapa com Mariscos</li>
+              <li>Xitsakato de Couve</li>
+              <li>Xiquinha de Cacana</li>
+              <li>Tivhove</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing-note" aria-label="Mensagem de agradecimento">
+        <span class="closing-star" aria-hidden="true">✳</span>
+        <p>Que a alegria deste dia<br>se prolongue em cada brinde.</p>
+        <span class="closing-signature">Com carinho, Patricio &amp; Percina</span>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>19 · 12 · 26</span>
+      <span class="footer-heart" aria-hidden="true">♡</span>
+      <span>feito com amor</span>
+    </footer>
+  </div>
+</body>
+</html>
